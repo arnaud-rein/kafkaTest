@@ -2,7 +2,7 @@ package com.kafkaTest.kafkaTest.kafka;
 
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 
 @Service
 public class MessageConsumer {
